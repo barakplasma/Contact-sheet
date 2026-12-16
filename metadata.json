@@ -1,0 +1,6 @@
+{
+  "name": "Contact Sheet",
+  "description": "Generate a full-frame video contact sheet in a grid layout with timestamp overlays on every thumbnail — processed locally in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
